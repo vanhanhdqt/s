@@ -1,0 +1,6 @@
+{
+  "name": "Long Thành Airport SOP Reference V1",
+  "description": "Thư viện nghiên cứu và tham chiếu SOP vận hành nhà ga Sân bay Quốc tế Long Thành: 15 nhóm SOP, checklist ca trực, ma trận RACI, KPI, rủi ro và nguồn chuẩn IATA/ICAO/Việt Nam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
